@@ -24,7 +24,7 @@ header {
 }
 
 .logo {
-    color: #f1d7f6;
+    color: #dcc6e0;
     font-size: 25px;
 }
 
@@ -98,15 +98,17 @@ header {
 .profile-image {
     display: flex;
     justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
 }
 
 .foto-profil {
-    width: 230px;
-    height: 230px;
+    width: 350px;
+    height: 350px;
     border-radius: 50%;
-    border: 6px solid white;
+    border: 6px solid rgb(236, 112, 203);
     object-fit: cover;
-    object-position: top;
+    object-position: center 20%;
 }
 
 section {
@@ -131,8 +133,18 @@ section {
     padding: 25px;
     background: white;
     border-radius: 10px;
-    text-align: left;
     box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    text-align: left;
+}
+
+.biodata p {
+    padding: 10px;
+    background: #fdddff;
+    border-radius: 8px;
 }
 
 .education {
@@ -224,6 +236,10 @@ footer {
         gap: 15px;
     }
 
+    .biodata {
+        grid-template-columns: 1fr;
+    }
+
     .navbar ul {
         flex-wrap: wrap;
         justify-content: center;
@@ -241,8 +257,8 @@ footer {
     }
 
     .foto-profil {
-        width: 180px;
-        height: 180px;
+        width: 230px;
+        height: 230px;
     }
 
     .project-container {
