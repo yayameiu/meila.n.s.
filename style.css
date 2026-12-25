@@ -106,7 +106,7 @@ header {
     width: 350px;
     height: 350px;
     border-radius: 50%;
-    border: 6px solid rgb(236, 112, 203);
+    border: 6px solid #c969c4;
     object-fit: cover;
     object-position: center 20%;
 }
