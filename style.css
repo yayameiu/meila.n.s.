@@ -1,7 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
@@ -10,6 +15,23 @@ body {
     background: #ffffff;
     color: #7b5881;
     line-height: 1.6;
+}
+
+/* Paragraf pakai Arial */
+p {
+    font-family: Arial, sans-serif;
+}
+
+/* Teks welcome tetap Dancing Script */
+.welcome {
+    font-family: 'Dancing Script', cursive;
+    color: #94699b;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+button {
+    font-family: 'Dancing Script', cursive;
 }
 
 header {
@@ -41,7 +63,7 @@ header {
 }
 
 .navbar a:hover {
-    color: #9a5f8c;
+    color: #ecc1e8;
 }
 
 .home {
@@ -56,12 +78,6 @@ header {
 
 .home-content {
     max-width: 600px;
-}
-
-.welcome {
-    color: #94699b;
-    font-weight: bold;
-    letter-spacing: 2px;
 }
 
 .home h1 {
@@ -89,10 +105,12 @@ header {
     color: white;
     text-decoration: none;
     border-radius: 6px;
+    transition: 0.3s;
 }
 
 .btn:hover {
     background: #ecc1e8;
+    color: #441643;
 }
 
 .profile-image {
@@ -106,7 +124,7 @@ header {
     width: 350px;
     height: 350px;
     border-radius: 50%;
-    border: 6px solid #c969c4;
+    border: 6px solid rgb(236, 112, 203);
     object-fit: cover;
     object-position: center 20%;
 }
@@ -133,8 +151,7 @@ section {
     padding: 25px;
     background: white;
     border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 15px;
@@ -171,13 +188,13 @@ section {
     background: white;
     padding: 18px 25px;
     border-radius: 8px;
-    border: 1px solid #bae6fd;
+    border: 1px solid #ecc1e8;
     font-weight: bold;
     transition: 0.3s;
 }
 
 .skill-card:hover {
-    background: #f983aadf;
+    background: #a9037a;
     color: white;
     transform: translateY(-5px);
 }
@@ -196,7 +213,7 @@ section {
     background: white;
     padding: 25px;
     border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
     transition: 0.3s;
 }
 
@@ -223,21 +240,16 @@ section {
 }
 
 footer {
-    background: #0f172a;
+    background: #412f44;
     color: white;
     text-align: center;
     padding: 20px;
 }
 
 @media screen and (max-width: 768px) {
-
     .navbar {
         flex-direction: column;
         gap: 15px;
-    }
-
-    .biodata {
-        grid-template-columns: 1fr;
     }
 
     .navbar ul {
@@ -261,6 +273,7 @@ footer {
         height: 230px;
     }
 
+    .biodata,
     .project-container {
         grid-template-columns: 1fr;
     }
